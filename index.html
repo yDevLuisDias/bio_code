@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioCode</title>
+    <link rel="stylesheet" href="style/main.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>🌍 BioCode</h1>
+      <p>Aprenda programação enquanto salva o planeta.</p>
+    </header>
+
+    <!-- Tela Inicial / Menu -->
+    <div id="splash-screen" class="splash-screen">
+      <div class="splash-content">
+        <h1>🌍 BioCode</h1>
+        <p><strong>Aprender programação pode salvar o mundo.</strong></p>
+        <p class="splash-subtitle">3 níveis. 3 biomas. 3 conceitos de código.</p>
+        <ul class="splash-features">
+          <li>🏘️ <strong>Belém:</strong> Aprenda IF (decisões)</li>
+          <li>🌳 <strong>Amazônia:</strong> Aprenda FOR (repetição)</li>
+          <li>🏙️ <strong>São Paulo:</strong> Aprenda Comparação</li>
+        </ul>
+        <button id="btn-start-game" class="btn-start">▶️ Começar</button>
+        <p class="splash-info">Inspirado na COP30 em Belém, 2025</p>
+      </div>
+    </div>
+
+    <main class="app-main hidden" id="main-game">
+      <section class="hud" aria-label="Painel de aprendizado">
+        <div class="hud-section">
+          <h2>Nível Atual</h2>
+          <p id="level-name">Carregando...</p>
+        </div>
+        <div class="hud-metrics">
+          <div class="metric"><strong>⭐ XP:</strong> <span id="player-xp">0</span></div>
+          <div class="metric"><strong>⏱️ Tempooooo:</strong> <span id="level-time">0s</span></div>
+          <div class="metric"><strong>💧 Rio:</strong> <span id="river-state">sujo</span></div>
+          <div class="metric"><strong>🌳 Floresta:</strong> <span id="forest-health">50%</span></div>
+          <div class="metric"><strong>CO₂:</strong> <span id="co2-level">100</span></div>
+          <div class="metric"><strong>📊 Score:</strong> <span id="level-score">0</span></div>
+        </div>
+        <div class="hud-section">
+          <h2>Objetivo</h2>
+          <p id="level-goal">Prepare-se para aprender.</p>
+        </div>
+        <div class="hud-section">
+          <h2>Dica de Código</h2>
+          <pre id="code-hint">...</pre>
+        </div>
+      </section>
+
+      <section class="game-area" aria-label="Area do jogo">
+        <canvas id="game-canvas" width="640" height="480"></canvas>
+        <div id="dialog-box" class="dialog" role="dialog" aria-live="polite">
+          <p id="dialog-text">Bem-vindo ao BioCode!</p>
+        </div>
+        <!-- Painel de código: abre com U -->
+        <div id="code-panel" class="code-panel hidden">
+          <textarea id="code-input" placeholder="Digite seu código aqui (Ctrl+Space = sugestões)"></textarea>
+          <button id="execute-code">▶️ Executar</button>
+          <div id="code-feedback" class="code-feedback"></div>
+        </div>
+        <!-- Modal de conclusão do nível -->
+        <div id="level-complete-modal" class="modal hidden">
+          <div class="modal-content">
+            <h2 id="complete-title">Parabéns!</h2>
+            <p id="complete-message">Você salvou este bioma.</p>
+            <p id="complete-stats">XP: 0 | Score: 0 | Tempo: 0s</p>
+            <div class="modal-buttons">
+              <button id="btn-next-level" class="btn-primary">Próximo Nível →</button>
+              <button id="btn-retry-level" class="btn-secondary">Repetir Nível</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="helper" aria-label="Guia de controles">
+        <h2>Como Jogar</h2>
+        <ul>
+          <li><strong>Mover:</strong> Setas ou WASD</li>
+          <li><strong>Interagir:</strong> E ou clique</li>
+          <li><strong>Código:</strong> Tecla U</li>
+          <li><strong>Objetivo:</strong> Resolver desafios</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <small>Projeto educativo inspirado na COP30.</small>
+    </footer>
+
+    <!-- Módulos da Arquitetura POO -->
+    <script src="scripts/game-state.js"></script>
+    <script src="scripts/renderer.js"></script>
+    <script src="scripts/input-handler.js"></script>
+    <script src="scripts/level-manager.js"></script>
+    <script src="scripts/game-engine.js"></script>
+    
+    <!-- Configuração de Níveis -->
+    <script src="scripts/level1_belem.js"></script>
+    <script src="scripts/level2_amazonia.js"></script>
+    <script src="scripts/level3_saopaulo.js"></script>
+    <script src="scripts/code-panel-enhanced.js"></script>
+    
+    <!-- Script legado (compatibilidade) -->
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

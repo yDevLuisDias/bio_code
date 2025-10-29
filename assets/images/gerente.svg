@@ -1,0 +1,21 @@
+<svg viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cabelo -->
+  <path d="M 25 35 Q 40 20 55 35" fill="#333"/>
+  
+  <!-- Cabeça -->
+  <circle cx="40" cy="45" r="15" fill="#F5D7B3"/>
+  
+  <!-- Olhos (com óculos) -->
+  <circle cx="33" cy="43" r="5" fill="none" stroke="#000" stroke-width="1.5"/>
+  <circle cx="47" cy="43" r="5" fill="none" stroke="#000" stroke-width="1.5"/>
+  <line x1="38" y1="43" x2="42" y2="43" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Corpo/Terno -->
+  <rect x="15" y="60" width="50" height="40" rx="5" fill="#2F4F4F"/>
+  
+  <!-- Gravata -->
+  <polygon points="40,60 35,75 45,75" fill="#DC143C"/>
+  
+  <!-- Documento/Celular na mão -->
+  <rect x="5" y="65" width="15" height="20" rx="2" fill="#E0E0E0" stroke="#000" stroke-width="1"/>
+</svg>

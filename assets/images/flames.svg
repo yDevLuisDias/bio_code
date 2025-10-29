@@ -1,0 +1,17 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Base da chama (amarelo) -->
+  <path d="M 20 100 Q 50 80 80 100 L 50 60 Z" fill="#FFD700"/>
+  
+  <!-- Meio da chama (laranja) -->
+  <path d="M 30 100 Q 50 60 70 100 L 50 40 Z" fill="#FF8C00"/>
+  
+  <!-- Topo da chama (vermelho) -->
+  <path d="M 40 100 Q 50 40 60 100 L 50 20 Z" fill="#DC143C"/>
+  
+  <!-- Faíscas -->
+  <g fill="#FF4500">
+    <circle cx="25" cy="70" r="5"/>
+    <circle cx="75" cy="70" r="5"/>
+    <circle cx="50" cy="10" r="3"/>
+  </g>
+</svg>

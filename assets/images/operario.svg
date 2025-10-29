@@ -1,0 +1,21 @@
+<svg viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Capacete -->
+  <path d="M 20 35 Q 40 20 60 35" fill="#B0C4DE"/>
+  <rect x="20" y="35" width="40" height="8" fill="#B0C4DE"/>
+  
+  <!-- Cabeça -->
+  <circle cx="40" cy="50" r="14" fill="#D2B48C"/>
+  
+  <!-- Olhos -->
+  <circle cx="35" cy="48" r="2" fill="#000"/>
+  <circle cx="45" cy="48" r="2" fill="#000"/>
+  
+  <!-- Corpo/Macacão -->
+  <rect x="15" y="65" width="50" height="35" rx="5" fill="#696969"/>
+  
+  <!-- Ferramenta (Chave inglesa) -->
+  <g transform="translate(5, 60) rotate(-30)">
+    <rect x="0" y="0" width="10" height="30" fill="#A9A9A9"/>
+    <path d="M 5 0 L 15 -5 L 15 5 Z" fill="#808080"/>
+  </g>
+</svg>

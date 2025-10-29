@@ -1,0 +1,26 @@
+<svg viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Chapéu de palha -->
+  <ellipse cx="40" cy="25" rx="25" ry="8" fill="#F5DEB3"/>
+  <ellipse cx="40" cy="23" rx="12" ry="5" fill="#D2B48C"/>
+  
+  <!-- Cabeça -->
+  <circle cx="40" cy="40" r="15" fill="#E8C39C"/>
+  
+  <!-- Olhos -->
+  <circle cx="34" cy="38" r="2" fill="#000"/>
+  <circle cx="46" cy="38" r="2" fill="#000"/>
+  
+  <!-- Barba/Bigode -->
+  <path d="M 30 45 Q 40 55 50 45" stroke="#654321" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Corpo/Camisa -->
+  <rect x="20" y="55" width="40" height="30" rx="5" fill="#87CEEB"/>
+  
+  <!-- Braços -->
+  <rect x="10" y="58" width="12" height="20" rx="3" fill="#E8C39C"/>
+  <rect x="58" y="58" width="12" height="20" rx="3" fill="#E8C39C"/>
+  
+  <!-- Vara de pescar -->
+  <line x1="65" y1="20" x2="75" y2="80" stroke="#8B4513" stroke-width="3"/>
+  <line x1="65" y1="20" x2="50" y2="15" stroke="#000" stroke-width="1"/>
+</svg>

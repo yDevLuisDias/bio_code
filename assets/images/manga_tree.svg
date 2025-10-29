@@ -1,0 +1,18 @@
+<svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tronco -->
+  <rect x="42" y="70" width="16" height="50" fill="#8B4513"/>
+  
+  <!-- Copa da árvore (folhagem) -->
+  <circle cx="50" cy="50" r="40" fill="#3CB371"/>
+  <circle cx="30" cy="60" r="25" fill="#2E8B57"/>
+  <circle cx="70" cy="60" r="25" fill="#2E8B57"/>
+  
+  <!-- Mangas (frutos) -->
+  <g fill="#FF8C00" stroke="#FF4500" stroke-width="1">
+    <ellipse cx="40" cy="55" rx="5" ry="7"/>
+    <ellipse cx="60" cy="55" rx="5" ry="7"/>
+    <ellipse cx="50" cy="70" rx="5" ry="7"/>
+    <ellipse cx="35" cy="75" rx="5" ry="7"/>
+    <ellipse cx="65" cy="75" rx="5" ry="7"/>
+  </g>
+</svg>

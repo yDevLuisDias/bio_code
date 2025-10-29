@@ -1,0 +1,20 @@
+<svg viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="oilGrad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1f1f1f"/>
+      <stop offset="60%" stop-color="#2a2a2a"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7FFFD4" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#FF69B4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mancha principal irregular -->
+  <path d="M10,30 Q20,12 38,18 Q42,8 58,14 Q78,8 88,26 Q86,40 70,44 Q58,56 44,48 Q28,54 18,44 Q6,40 10,30 Z" fill="url(#oilGrad)"/>
+  
+  <!-- Brilho iridescente -->
+  <path d="M18,28 Q28,20 44,24 Q50,20 62,24 Q76,22 82,30 Q80,38 68,40 Q56,48 44,40 Q30,46 24,38 Q16,36 18,28 Z" fill="url(#sheen)"/>
+</svg>
